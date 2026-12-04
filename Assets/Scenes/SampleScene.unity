@@ -26216,7 +26216,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &973867279
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26257,7 +26257,7 @@ Light:
   serializedVersion: 12
   m_Type: 2
   m_Color: {r: 0.9960785, g: 0.7411765, b: 0.41960788, a: 1}
-  m_Intensity: 4
+  m_Intensity: 6
   m_Range: 35.42669
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -30022,7 +30022,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1126413073
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -31645,7 +31645,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1217094242
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38480,7 +38480,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1593491358
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38584,7 +38584,7 @@ Transform:
   m_GameObject: {fileID: 1593491357}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 40.84626, y: 3.94108, z: 69.89353}
+  m_LocalPosition: {x: 40.84626, y: 2.94, z: 69.89353}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -42847,7 +42847,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1778966365
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43820,7 +43820,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1831858508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43861,7 +43861,7 @@ Light:
   serializedVersion: 12
   m_Type: 2
   m_Color: {r: 0.9960785, g: 0.7411765, b: 0.41960788, a: 1}
-  m_Intensity: 4
+  m_Intensity: 6
   m_Range: 35.42669
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -50557,7 +50557,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &2121732691
 MonoBehaviour:
   m_ObjectHideFlags: 0
